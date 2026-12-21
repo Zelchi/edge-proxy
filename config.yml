@@ -1,6 +1,6 @@
 rate_limit:
-  requests_per_second: 25
-  burst: 50
+  requests_per_second: 300
+  burst: 1000
 
 http:
   address: ":80"
@@ -20,6 +20,9 @@ http:
     - host: retro.zelchi.com
       upstream: http://host.docker.internal:6767
       preserve_host: true
+    - host: tautaf.zelchi.com
+      upstream: http://host.docker.internal:3334
+      preserve_host: true
 
 https:
   address: ":443"
@@ -33,6 +36,7 @@ https:
       - drive.zelchi.com
       - luna.zelchi.com
       - retro.zelchi.com
+      - tautaf.zelchi.com
       - crash.zelchi.com
 
 tcp:
