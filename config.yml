@@ -14,9 +14,6 @@ http:
     - host: foundry.zelchi.com
       upstream: http://host.docker.internal:30001
       preserve_host: true
-    - host: luna.zelchi.com
-      upstream: http://host.docker.internal:7676
-      preserve_host: true
     - host: retro.zelchi.com
       upstream: http://host.docker.internal:6767
       preserve_host: true
@@ -37,7 +34,6 @@ https:
       - solar.zelchi.com
       - foundry.zelchi.com
       - drive.zelchi.com
-      - luna.zelchi.com
       - retro.zelchi.com
       - tautaf.zelchi.com
       - test.zelchi.com
